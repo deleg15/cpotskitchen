@@ -1,0 +1,16 @@
+{
+  "name": "CpotsKitchen",
+  "short_name": "CpotsKitchen",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c91f32",
+  "icons": [
+    {
+      "src": "./resources/favicon.png",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
